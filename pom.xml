@@ -22,7 +22,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <java.version>25</java.version>
     <liquibase.version>5.0.4</liquibase.version>
-    <openfeign-querydsl.version>7.7</openfeign-querydsl.version>
+    <openfeign-querydsl.version>7.8.2</openfeign-querydsl.version>
     <maven.build.timestamp.format>yyyy-MM-dd&apos;T&apos;HH-mm-ssZ</maven.build.timestamp.format>
     <build.timestamp>${maven.build.timestamp}</build.timestamp>
   </properties>
