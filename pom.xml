@@ -146,7 +146,7 @@
       <plugin>
         <groupId>org.liquibase</groupId>
         <artifactId>liquibase-maven-plugin</artifactId>
-        <version>5.0.4</version>
+        <version>5.0.5</version>
         <configuration>
           <changeLogFile>src/main/resources/db/changelog.xml</changeLogFile>
           <diffChangeLogFile>src/main/resources/db/${maven.build.timestamp}_changelog.xml</diffChangeLogFile>
@@ -167,7 +167,7 @@
           <dependency>
             <groupId>org.liquibase.ext</groupId>
             <artifactId>liquibase-hibernate7</artifactId>
-            <version>5.0.4</version>
+            <version>5.0.5</version>
           </dependency>
           <dependency>
             <groupId>com.mysql</groupId>
